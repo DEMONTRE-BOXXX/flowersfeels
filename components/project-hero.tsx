@@ -9,7 +9,7 @@ export function ProjectHero() {
       className="flex flex-col items-center gap-10 pb-4 pt-6 text-center md:gap-12 md:pt-10"
     >
       <h1 id="hero-heading" className="sr-only">
-        {project.name}
+        {project.headline}
       </h1>
 
       <RingEmblem />

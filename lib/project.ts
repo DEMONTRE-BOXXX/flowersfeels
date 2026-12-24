@@ -1,5 +1,6 @@
 export const project = {
   name: 'Page of sales & E-Commerce',
+  headline: 'Feel the XPRNS',
   whatItIs: 'A site for showing decor articles and flower arrangements.',
   whyItMatters: "It's the principal sales channel.",
   author: 'Abraham Vázquez',
