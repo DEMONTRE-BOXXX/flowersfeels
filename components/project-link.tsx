@@ -1,0 +1,24 @@
+import { ArrowUpRight } from 'lucide-react'
+import { project } from '@/lib/project'
+
+export function ProjectLink() {
+  if (!project.link) {
+    return (
+      <span className="inline-flex items-center gap-2 rounded-full border border-dashed border-border px-5 py-3 text-sm font-medium text-muted-foreground">
+        Link coming soon
+      </span>
+    )
+  }
+
+  return (
+    <a
+      href={project.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+    >
+      Visit the project
+      <ArrowUpRight className="size-4" aria-hidden="true" />
+    </a>
+  )
+}
