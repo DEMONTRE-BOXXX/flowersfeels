@@ -1,10 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Bricolage_Grotesque, Inter } from 'next/font/google'
+import { Inter, Orbitron } from 'next/font/google'
 import './globals.css'
 
 const _inter = Inter({ subsets: ['latin'] })
-const _bricolage = Bricolage_Grotesque({ subsets: ['latin'] })
+const _orbitron = Orbitron({ subsets: ['latin'], weight: ['500', '700', '800'] })
 
 export const metadata: Metadata = {
   title: 'Page of sales & E-Commerce — Abraham Vázquez',
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light',
-  themeColor: '#ff2e93',
+  colorScheme: 'dark',
+  themeColor: '#080b16',
 }
 
 export default function RootLayout({
@@ -41,7 +41,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-background">
+    <html lang="en" className="dark bg-background">
       <body className="font-sans antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
